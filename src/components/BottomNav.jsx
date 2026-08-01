@@ -8,6 +8,8 @@ export default function BottomNav() {
   const location = useLocation();
   const { language } = useApp();
 
+  // Navbar
+
   const NAV_ITEMS = [
     { path: '/home',        icon: Home,         labelKey: 'nav_home',    id: 'nav-home' },
     { path: '/records',     icon: FileText,      labelKey: 'nav_records', id: 'nav-records' },

@@ -7,7 +7,7 @@ const SUGGESTIONS = [
   'What medicines am I taking?',
   'Show my last blood test',
   'Check my reminders',
-  'Health summary',
+  'Health Summary',
 ];
 
 const formatTime = () => {
